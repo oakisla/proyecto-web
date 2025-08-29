@@ -1,0 +1,35 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+header {
+    background: #c4d2a0;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+header .logo { height: 60px; }
+header h1 { font-size: 1.8em; font-weight: bold; }
+header #hora { margin-left: auto; font-size: 0.9em; }
+main { display: flex; padding: 15px; }
+.contenido { flex: 3; padding: 10px; }
+.contenido article { margin-bottom: 20px; }
+.contenido h2 { font-size: 1.4em; margin-bottom: 8px; }
+aside { flex: 1; padding: 10px; background: #f8f8f0; border-left: 1px solid #ccc; }
+aside ul { list-style: none; margin-bottom: 15px; }
+aside li { margin-bottom: 8px; }
+aside a { display: block; padding: 5px; text-decoration: none; font-weight: bold; }
+.link1 { background: #d6e9c6; }
+.link2 { background: #c4e3f3; }
+.link3 { background: #faf2cc; }
+.link4 { background: #ebcccc; }
+aside a:hover { opacity: 0.8; }
+.nota { font-size: 0.85em; color: #333; }
+footer { background: #c4b89e; text-align: center; padding: 12px; margin-top: 10px; font-size: 0.9em; }
